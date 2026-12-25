@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Time based greeting</title>
+    </head>
+    <style>
+        #greetingbtn{
+            padding: 12px 24px;
+            font-size: 16px;
+            color: white;
+            background-color: #007bff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+    <body>
+        <button id="greetingbtn" onclick="showGreeting()">Show Greeting</button>
+        <script>
+            function showGreeting(){
+                const cursorHour =new Date().getHours();
+                let Greeting;
+                if(cursorHour>=5 && cursorHour < 12){
+                    Greeting="Good Morning";
+                }else if(cursorHour>=12 && cursorHour < 18){
+                     Greeting="Good Afternoon";
+                }else{
+                     Greeting="Good Evening";
+                }
+                alert(Greeting);
+            }
+        </script>
+    </body>
+</html>

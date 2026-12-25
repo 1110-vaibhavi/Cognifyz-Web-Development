@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Color Changing Button</title>
+    </head>
+    <style>
+        #colorbtn{
+            padding: 12px 24px;
+            font-size: 16px;
+            color: white;
+            background-color: #007bff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+    <body>
+        <button id="colorbtn">Click Mee to Change Color</button>
+        <script>
+            const btn =document.getElementById("colorbtn");
+            let isblue=true;
+            btn.addEventListener("click",function (){
+                if(isblue){
+                    btn.style.backgroundColor="#28a745";
+                }else{
+                    btn.style.backgroundColor="007bff"
+                }
+                isblue=!isblue;
+            })
+        </script>
+    </body>
+</html>
